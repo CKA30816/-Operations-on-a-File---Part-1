@@ -1,0 +1,2 @@
+ File in write mode.Codingal is a great platform to learn coding.
+ File in append mode.Codingal is a great platform to learn coding.
